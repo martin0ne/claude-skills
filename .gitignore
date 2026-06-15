@@ -1,0 +1,17 @@
+# macOS / iCloud cruft
+.DS_Store
+Icon?
+._*
+*.icloud
+
+# build / packaging
+dist/
+*.zip
+
+# logs / local state
+*.log
+.health/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
