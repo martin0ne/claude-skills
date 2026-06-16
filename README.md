@@ -28,6 +28,22 @@ skills/<name>/
 └── assets/             # templates used in output
 ```
 
+### Running the helper scripts directly
+
+Two skills bundle standalone scripts you can run outside the agent — pure Python/bash stdlib, no installs:
+
+```bash
+# kb-rag — BM25 retrieval with file:line provenance (Python 3.9+)
+python3 skills/kb-rag/scripts/kb_search.py index  <docs-folder>          # build the index
+python3 skills/kb-rag/scripts/kb_search.py search <docs-folder> "query"  # ranked hits + citations
+python3 skills/kb-rag/scripts/kb_search.py stats  <docs-folder>          # index summary
+
+# repo-publish-audit — deterministic secret/PII pre-scan (bash + git)
+bash skills/repo-publish-audit/scripts/scan_secrets.sh <repo-path>
+```
+
+`skills/repo-publish-audit/scripts/audit_workflow.js` is a Claude Code **Workflow-runtime** module (run by the agent via the Workflow tool), not a standalone Node CLI. The other three skills (`case-study-builder`, `ai-workshop`, `weekly-podcast-brief`) are prompt-driven and run inside Claude Code.
+
 ## Author
 
 Marcin J. Ołdak — AI builder. [mjoldak.pl](https://www.mjoldak.pl) · [github.com/martin0ne](https://github.com/martin0ne)
