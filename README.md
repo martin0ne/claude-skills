@@ -1,6 +1,6 @@
 # claude-skills
 
-A toolkit of reusable [Claude Code](https://docs.anthropic.com/en/docs/claude-code) **skills** — self-contained packages (`SKILL.md` + bundled scripts/references/assets) that turn a general agent into a specialized one for a specific workflow. Built and used in production as part of my day-to-day AI build work.
+A toolkit of reusable [Claude Code](https://docs.anthropic.com/en/docs/claude-code) **skills** — self-contained packages (`SKILL.md` + bundled scripts/references/assets) that turn a general agent into a specialized one for a specific workflow. Built and used as part of my day-to-day AI build work.
 
 Each skill follows the progressive-disclosure model: a short metadata header decides *when* the skill fires, the body carries the *how*, and bundled resources load only when needed.
 
